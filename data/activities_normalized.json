@@ -3300,5 +3300,18 @@
     "start_date_local": "2026-11-24T09:31:25",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 600.0,
+    "elevation_gain": 0.0,
+    "id": "25279493254",
+    "moving_time": 938.8090209960938,
+    "name": "Pool Swim",
+    "raw_activity_type": "lap_swimming",
+    "raw_type": "lap_swimming",
+    "start_date_local": "2026-12-03T09:13:00",
+    "type": "Swim",
+    "year": 2026
   }
 ]
