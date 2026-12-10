@@ -2294,6 +2294,15 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25279493254",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 9,
+      "name": "Swim",
+      "subtype": "lap_swimming",
+      "type": "Swim",
+      "url": "https://connect.garmin.com/modern/activity/25343300290",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4220,6 +4229,15 @@
           "distance": 600.0,
           "elevation_gain": 0.0,
           "moving_time": 938.8090209960938
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "25343300290"
+          ],
+          "count": 1,
+          "distance": 600.0,
+          "elevation_gain": 0.0,
+          "moving_time": 0.0
         }
       },
       "VirtualRide": {
@@ -4331,7 +4349,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09T01:14:29.307466+00:00",
+  "generated_at": "2026-12-10T05:36:17.670591+00:00",
   "other_bucket": "OtherSports",
   "repo": "ryanhowdy/git-sweaty",
   "source": "garmin",
