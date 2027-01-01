@@ -4349,7 +4349,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:17:09.017349+00:00",
+  "generated_at": "2027-01-01T21:39:04.345995+00:00",
   "other_bucket": "OtherSports",
   "repo": "ryanhowdy/git-sweaty",
   "source": "garmin",
@@ -4417,6 +4417,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
